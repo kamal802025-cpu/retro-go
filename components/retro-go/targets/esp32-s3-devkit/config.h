@@ -79,10 +79,9 @@
 #define RG_GPIO_LCD_BCKL            GPIO_NUM_NC
 #define RG_GPIO_LCD_RST             GPIO_NUM_12
 
-#define RG_GPIO_SDSPI_MISO          GPIO_NUM_40
-#define RG_GPIO_SDSPI_MOSI          GPIO_NUM_38
-#define RG_GPIO_SDSPI_CLK           GPIO_NUM_39
-// #define RG_GPIO_SDSPI_CS            GPIO_NUM_10
+#define RG_GPIO_SDMMC_CMD          GPIO_NUM_38
+#define RG_GPIO_SDMMC_CLK          GPIO_NUM_39
+#define RG_GPIO_SDMMC_DO           GPIO_NUM_40
 
 // External I2S DAC
 // #define RG_GPIO_SND_I2S_BCK         41
